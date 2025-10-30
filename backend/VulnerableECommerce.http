@@ -1,0 +1,6 @@
+@VulnerableECommerce_HostAddress = http://localhost:5299
+
+GET {{VulnerableECommerce_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

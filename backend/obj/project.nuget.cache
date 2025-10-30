@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "i85hNmU52+98w89JtTILZWcpEYj2WeCvRU4bSCj0YK61YPikOpJsqnkGn54Ib6YiH2nOf0UZWl4T99IjNcJatg==",
+  "success": true,
+  "projectFilePath": "G:\\Samples\\IRIS-GitHubCopilot-POC\\security\\VulnerableECommerce\\VulnerableECommerce.csproj",
+  "expectedPackageFiles": [
+    "G:\\NuGetPackages\\microsoft.aspnetcore.openapi\\8.0.0\\microsoft.aspnetcore.openapi.8.0.0.nupkg.sha512",
+    "G:\\NuGetPackages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "G:\\NuGetPackages\\microsoft.openapi\\1.4.3\\microsoft.openapi.1.4.3.nupkg.sha512",
+    "G:\\NuGetPackages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "G:\\NuGetPackages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "G:\\NuGetPackages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "G:\\NuGetPackages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
